@@ -2,7 +2,7 @@
 - 🔭 I’m currently working on **lots of small projects**
 - 🌱 I’m currently learning **Golang and Svelte**
 - 😄 Pronouns: **He/Him**
-- ⚡ Fun facts: **I'm a karate black belt and I play the piano**
+- ⚡ Fun facts: **I'm a karate second degree black belt and I play the piano**
 
 # 💻 Tech Stack
 <p align="center">
